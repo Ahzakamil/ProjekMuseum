@@ -1,49 +1,134 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="800" height="340" viewBox="0 0 800 340">
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="420" viewBox="0 0 820 420">
   <defs>
+    <!-- Gradien Khas Instagram -->
+    <linearGradient id="ig-gradient" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#f09433" />
+      <stop offset="25%" stop-color="#e6683c" />
+      <stop offset="50%" stop-color="#dc2743" />
+      <stop offset="75%" stop-color="#cc2366" />
+      <stop offset="100%" stop-color="#bc1888" />
+    </linearGradient>
+
+    <linearGradient id="card-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1a111d" />
+      <stop offset="50%" stop-color="#120c14" />
+      <stop offset="100%" stop-color="#1f1122" />
+    </linearGradient>
+
+    <linearGradient id="ascii-grad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#f09433" />
+      <stop offset="50%" stop-color="#dc2743" />
+      <stop offset="100%" stop-color="#bc1888" />
+    </linearGradient>
+
+    <clipPath id="avatar-clip">
+      <circle cx="110" cy="260" r="56" />
+    </clipPath>
+
     <style>
-      .bg { fill: #0d1117; stroke: #00ff9c; stroke-width: 2; }
-      .header-bar { fill: #161b22; }
-      .title { font-family: 'Courier New', Courier, monospace; font-size: 14px; fill: #8b949e; font-weight: bold; }
-      .label { font-family: 'Courier New', Courier, monospace; font-size: 16px; fill: #00ff9c; font-weight: bold; }
-      .value { font-family: 'Courier New', Courier, monospace; font-size: 16px; fill: #e6edf3; }
-      .dim { font-family: 'Courier New', Courier, monospace; font-size: 14px; fill: #6e7681; }
-      .cursor { fill: #00ff9c; animation: blink 1s step-end infinite; }
-      @keyframes blink { 0%, 100% { opacity: 1; } 50% { opacity: 0; } }
+      .ascii {
+        font-family: 'Courier New', Courier, monospace;
+        font-size: 13.5px;
+        font-weight: bold;
+        fill: url(#ascii-grad);
+        white-space: pre;
+      }
+      .handle {
+        font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+        font-size: 15px;
+        font-weight: 600;
+        fill: #f09433;
+      }
+      .name {
+        font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+        font-size: 38px;
+        font-weight: 800;
+        fill: #ffffff;
+      }
+      .bio {
+        font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+        font-size: 15px;
+        fill: #d0cbd3;
+      }
+      .stat-num {
+        font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+        font-size: 34px;
+        font-weight: 800;
+        fill: url(#ig-gradient);
+      }
+      .stat-label {
+        font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+        font-size: 11px;
+        font-weight: 700;
+        fill: #a099a4;
+        letter-spacing: 1px;
+      }
+      .pill-text {
+        font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+        font-size: 12px;
+        font-weight: 600;
+        fill: #ffffff;
+      }
+      .footer-text {
+        font-family: 'Courier New', Courier, monospace;
+        font-size: 11px;
+        fill: #7d7482;
+      }
     </style>
   </defs>
 
-  <!-- Main Terminal Window -->
-  <rect x="10" y="10" width="780" height="320" rx="12" class="bg" />
+  <!-- Background Utama -->
+  <rect width="820" height="420" rx="16" fill="#0d090f" />
 
-  <!-- Header Bar -->
-  <path d="M 10 22 Q 10 10 22 10 L 778 10 Q 790 10 790 22 L 790 46 L 10 46 Z" class="header-bar" />
-  <line x1="10" y1="46" x2="790" y2="46" stroke="#30363d" stroke-width="1" />
+  <!-- Panel Header ASCII Art: AHZAAAA -->
+  <rect x="20" y="18" width="780" height="122" rx="12" fill="#140d16" stroke="#2f2134" stroke-width="1.5" />
+  <text x="410" y="42" text-anchor="middle" class="ascii">   _____   .__                                                      </text>
+  <text x="410" y="58" text-anchor="middle" class="ascii">  /  _  \  |  |__   _____________  _____   _____   _____   _____    </text>
+  <text x="410" y="74" text-anchor="middle" class="ascii"> /  /_\  \ |  |  \  \___   /\__  \ \__  \  \__  \  \__  \  \__  \   </text>
+  <text x="410" y="90" text-anchor="middle" class="ascii">/    |    \|   Y  \  /    /  / __ \_/ __ \_ / __ \_ / __ \_ / __ \_ </text>
+  <text x="410" y="106" text-anchor="middle" class="ascii">\____|__  /|___|  / /_____ \(____  (____  /(____  /(____  /(____  / </text>
+  <text x="410" y="122" text-anchor="middle" class="ascii">        \/      \/        \/     \/     \/      \/      \/      \/  </text>
 
-  <!-- Window Controls -->
-  <circle cx="32" cy="28" r="6" fill="#ff5f56" />
-  <circle cx="52" cy="28" r="6" fill="#ffbd2e" />
-  <circle cx="72" cy="28" r="6" fill="#27c93f" />
-  <text x="400" y="33" text-anchor="middle" class="title">user@github: ~/profile-scan</text>
+  <!-- Kartu Profil Utama (Tema IG) -->
+  <rect x="20" y="158" width="780" height="242" rx="22" fill="url(#card-bg)" stroke="url(#ig-gradient)" stroke-width="3.5" />
 
-  <!-- Terminal Content -->
-  <text x="35" y="84" class="dim">$ ./scan-profile.sh --user=USERNAME_KAMU</text>
+  <!-- Avatar dengan Ring Gradien Instagram -->
+  <circle cx="110" cy="260" r="64" fill="none" stroke="url(#ig-gradient)" stroke-width="4.5" />
+  <circle cx="110" cy="260" r="57" fill="#231827" />
+  <!-- Ilustrasi Avatar Sederhana -->
+  <g clip-path="url(#avatar-clip)">
+    <circle cx="110" cy="245" r="22" fill="#ffd2b3" />
+    <path d="M 88 242 C 88 218, 132 218, 132 242 C 132 232, 120 226, 110 226 C 100 226, 88 232, 88 242 Z" fill="#1e1e24" />
+    <ellipse cx="110" cy="306" rx="34" ry="28" fill="url(#ig-gradient)" />
+  </g>
 
-  <text x="35" y="122" class="label">USER        :</text>
-  <text x="190" y="122" class="value">Nama Kamu (@USERNAME_KAMU)</text>
+  <!-- Info Profil -->
+  <text x="200" y="216" class="handle">@ahhzza</text>
+  <text x="200" y="260" class="name">ahhzza</text>
+  <text x="200" y="292" class="bio">Developer | Creator • Building cool stuff on GitHub &amp; IG ✨</text>
 
-  <text x="35" y="156" class="label">ROLE        :</text>
-  <text x="190" y="156" class="value">Developer / Student / Tech Enthusiast</text>
+  <!-- Statistik Kanan Atas -->
+  <text x="765" y="232" text-anchor="end" class="stat-num">IG</text>
+  <text x="765" y="250" text-anchor="end" class="stat-label">THEME</text>
 
-  <text x="35" y="190" class="label">LOCATION    :</text>
-  <text x="190" y="190" class="value">Indonesia</text>
+  <!-- Garis Pemisah Halus -->
+  <line x1="200" y1="318" x2="765" y2="318" stroke="#35253a" stroke-width="1.5" />
 
-  <text x="35" y="224" class="label">STATUS      :</text>
-  <text x="190" y="224" class="value">Building, Learning &amp; Shipping</text>
+  <!-- Badges / Tech Stack Pills -->
+  <g transform="translate(200, 336)">
+    <rect x="0" y="0" width="96" height="30" rx="15" fill="#231827" stroke="url(#ig-gradient)" stroke-width="1.5" />
+    <text x="48" y="19" text-anchor="middle" class="pill-text">JavaScript</text>
 
-  <text x="35" y="258" class="label">FOCUS       :</text>
-  <text x="190" y="258" class="value">Web Dev, Python, Open Source</text>
+    <rect x="108" y="0" width="96" height="30" rx="15" fill="#231827" stroke="url(#ig-gradient)" stroke-width="1.5" />
+    <text x="156" y="19" text-anchor="middle" class="pill-text">TypeScript</text>
 
-  <!-- Prompt & Blinking Cursor -->
-  <text x="35" y="298" class="label">$ _</text>
-  <rect x="65" y="284" width="10" height="17" class="cursor" />
+    <rect x="216" y="0" width="84" height="30" rx="15" fill="#231827" stroke="url(#ig-gradient)" stroke-width="1.5" />
+    <text x="258" y="19" text-anchor="middle" class="pill-text">Python</text>
+
+    <rect x="312" y="0" width="92" height="30" rx="15" fill="#231827" stroke="url(#ig-gradient)" stroke-width="1.5" />
+    <text x="358" y="19" text-anchor="middle" class="pill-text">HTML/CSS</text>
+  </g>
+
+  <!-- Footer Kecil -->
+  <text x="765" y="382" text-anchor="end" class="footer-text">github.com/ahhzza</text>
 </svg>
