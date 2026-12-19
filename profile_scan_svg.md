@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="800" height="320" viewBox="0 0 800 320">
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="340" viewBox="0 0 800 340">
   <defs>
     <style>
       .bg { fill: #0d1117; stroke: #00ff9c; stroke-width: 2; }
@@ -13,12 +13,12 @@
   </defs>
 
   <!-- Main Terminal Window -->
-  <rect x="10" y="10" width="780" height="300" rx="12" class="bg" />
-  
+  <rect x="10" y="10" width="780" height="320" rx="12" class="bg" />
+
   <!-- Header Bar -->
   <path d="M 10 22 Q 10 10 22 10 L 778 10 Q 790 10 790 22 L 790 46 L 10 46 Z" class="header-bar" />
   <line x1="10" y1="46" x2="790" y2="46" stroke="#30363d" stroke-width="1" />
-  
+
   <!-- Window Controls -->
   <circle cx="32" cy="28" r="6" fill="#ff5f56" />
   <circle cx="52" cy="28" r="6" fill="#ffbd2e" />
@@ -26,24 +26,24 @@
   <text x="400" y="33" text-anchor="middle" class="title">user@github: ~/profile-scan</text>
 
   <!-- Terminal Content -->
-  <text x="35" y="82" class="dim">$ ./scan-profile.sh --user=USERNAME_KAMU</text>
-  
-  <text x="35" y="118" class="label">USER        :</text>
-  <text x="190" y="118" class="value">Nama Kamu (@USERNAME_KAMU)</text>
+  <text x="35" y="84" class="dim">$ ./scan-profile.sh --user=USERNAME_KAMU</text>
 
-  <text x="35" y="150" class="label">ROLE        :</text>
-  <text x="190" y="150" class="value">Developer / Student / Tech Enthusiast</text>
+  <text x="35" y="122" class="label">USER        :</text>
+  <text x="190" y="122" class="value">Nama Kamu (@USERNAME_KAMU)</text>
 
-  <text x="35" y="182" class="label">LOCATION    :</text>
-  <text x="190" y="182" class="value">Indonesia</text>
+  <text x="35" y="156" class="label">ROLE        :</text>
+  <text x="190" y="156" class="value">Developer / Student / Tech Enthusiast</text>
 
-  <text x="35" y="214" class="label">STATUS      :</text>
-  <text x="190" y="214" class="value">Building, Learning &amp; Shipping</text>
+  <text x="35" y="190" class="label">LOCATION    :</text>
+  <text x="190" y="190" class="value">Indonesia</text>
 
-  <text x="35" y="246" class="label">FOCUS       :</text>
-  <text x="190" y="246" class="value">Web Dev, Python, Open Source</text>
+  <text x="35" y="224" class="label">STATUS      :</text>
+  <text x="190" y="224" class="value">Building, Learning &amp; Shipping</text>
+
+  <text x="35" y="258" class="label">FOCUS       :</text>
+  <text x="190" y="258" class="value">Web Dev, Python, Open Source</text>
 
   <!-- Prompt & Blinking Cursor -->
-  <text x="35" y="286" class="label">$ _</text>
-  <rect x="65" y="272" width="10" height="17" class="cursor" />
+  <text x="35" y="298" class="label">$ _</text>
+  <rect x="65" y="284" width="10" height="17" class="cursor" />
 </svg>
